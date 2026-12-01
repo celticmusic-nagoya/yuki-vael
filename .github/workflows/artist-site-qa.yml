@@ -1,0 +1,34 @@
+name: Artist website QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check app.js && node --check scripts/qa.mjs
+      - run: npm install --no-save --package-lock=false playwright@1.51.1 axe-core@4.10.0
+      - run: npx playwright install --with-deps chromium
+      - name: Test exact candidate at Pages subpath
+        run: |
+          mkdir -p /tmp/artist/yuki-vael
+          cp -a index.html style.css app.js assets music /tmp/artist/yuki-vael/
+          python3 -m http.server 8765 --directory /tmp/artist >/tmp/artist-http.log 2>&1 &
+          for n in $(seq 1 15); do curl -fsS http://127.0.0.1:8765/yuki-vael/ >/dev/null && break; sleep 1; done
+          node scripts/qa.mjs
+          sha256sum index.html style.css app.js README.md > qa-results/changed-files.sha256
+          git rev-parse HEAD > qa-results/source-head.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: artist-site-qa
+          path: qa-results/

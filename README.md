@@ -1,8 +1,9 @@
-# Yuki Vael Official Website v1
-公開用静的サイト。追加費用不要。`index.html` を開くとプレビューできます。GitHub Pages公開時は、このZIPを展開し、ルートのファイルとフォルダを専用リポジトリ（推奨名 `yuki-vael`）へ配置してください。GitHub Settings > Pages > Deploy from a branch > main / (root)。公開URLが実際に開けることを確認してからSNSと団体サイトに追加します。
+# Yuki Vael Official Website
+公開用静的サイト。v2は音楽を中心としたエディトリアルデザイン。GitHub Pages: https://celticmusic-nagoya.github.io/yuki-vael/
 
-- 7曲の試聴候補（Ogg）と録音素材クレジットを収録。正式採用・ゲーム統合ではありません。
-- 顔写真・個人連絡先・未確認個人SNS URL・編集原本・非圧縮マスター・公開未確認音源は含めません。
-- 音源・画像はすべて同一サイトの相対パス。外部スクリプトやアナリティクスなし。
-- 新規楽曲の追加は個別の公開適格性、音声SHA、ライセンス表示を確認してから。
-- QAは実ローカル素材のブラウザ内読込で実施。公開先でのネットワーク配信/Android実機は未確認。
+- 既存7曲の試聴候補（Ogg）と録音素材クレジットを維持。正式採用・ゲーム統合ではありません。
+- 顔写真・個人連絡先・未確認個人SNS・編集原本・非圧縮マスター・公開未確認音源は含めません。
+- 音源・画像は同一サイトの相対パス。外部フォント・スクリプト・アナリティクスなし。
+- 新規楽曲は個別の公開適格性、音声SHA、ライセンス表示を確認してから。
+- v1 ZIPと manifest.json は初回公開原本の不変証跡として維持。v2変更HTML/CSS/JS/READMEのSHAはCIの changed-files.sha256、現行Git treeで確認する。
+- ブラウザQA: scripts/qa.mjs。5画面幅、全7音源再生、フィルタ、クレジット、axe、スクリーンショット。Android実機は別途確認。
