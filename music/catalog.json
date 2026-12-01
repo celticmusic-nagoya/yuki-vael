@@ -1,0 +1,112 @@
+[
+  {
+    "id": "D18",
+    "title": "The Road Home",
+    "file": "music/D18-The-Road-Home.ogg",
+    "seconds": 82.5,
+    "loop": false,
+    "credit": "by Yuki Vael",
+    "category": "ENDING",
+    "label": "エンディング",
+    "sha256": "3d1ea3f901e19d850eaff8b8380adb5a42b6c88a4cf5b90f5c6dfe99ccd59e6d",
+    "bytes": 1820960,
+    "recording_credits": [
+      "VSCO 2 CE — Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell; sample cutting Elan Hickler / Soundemote. CC0 1.0. https://github.com/sgossner/VSCO-2-CE .",
+      "Etherealwinds Harp 2: Community Edition — Versilian Studios; Floe team FLAC conversion and retuning. https://github.com/floe-audio/Harp ; https://versilian-studios.com/etherealwinds-harp/ ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ."
+    ]
+  },
+  {
+    "id": "D11",
+    "title": "The Oath at Dawn",
+    "file": "music/D11-The-Oath-at-Dawn.ogg",
+    "seconds": 73.11110416666666,
+    "loop": false,
+    "credit": "by Yuki Vael",
+    "category": "EVENT",
+    "label": "イベント",
+    "sha256": "732c4b50718a258b29beae7b01a9cd3b09a09232e9f219306bad80ce612e8320",
+    "bytes": 1596891,
+    "recording_credits": [
+      "VSCO 2 CE — Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell; sample cutting Elan Hickler / Soundemote. CC0 1.0. https://github.com/sgossner/VSCO-2-CE ."
+    ]
+  },
+  {
+    "id": "D09",
+    "title": "The Silver Grove",
+    "file": "music/D09-The-Silver-Grove.ogg",
+    "seconds": 57.584625,
+    "loop": false,
+    "credit": "by Yuki Vael",
+    "category": "CELTIC",
+    "label": "ケルト音楽",
+    "sha256": "67fac3123ba2a3d894fc8f48570b08f9c3ef76e807c6ce92c6e5e75d1228fdad",
+    "bytes": 1282017,
+    "recording_credits": [
+      "Multi-sampled Hammered Dulcimer — iternetcone. https://freesound.org/people/iternetcone/packs/19445/ ; upstream decoding, trimming and pitch relabeling by ferrosintesis. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ .",
+      "Etherealwinds Harp 2: Community Edition — Versilian Studios; Floe team FLAC conversion and retuning. https://github.com/floe-audio/Harp ; https://versilian-studios.com/etherealwinds-harp/ ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ."
+    ]
+  },
+  {
+    "id": "D14",
+    "title": "Beneath the Hollow",
+    "file": "music/D14-Beneath-the-Hollow.ogg",
+    "seconds": 80.0,
+    "loop": true,
+    "credit": "by Yuki Vael",
+    "category": "FIELD",
+    "label": "ダンジョン",
+    "sha256": "7bb8464e11e70e21924c6db7e70fabdcab5c90ad635166867140af18352df98d",
+    "bytes": 1745816,
+    "recording_credits": [
+      "Multi-sampled Hammered Dulcimer — iternetcone. https://freesound.org/people/iternetcone/packs/19445/ ; upstream decoding, trimming and pitch relabeling by ferrosintesis. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ .",
+      "Etherealwinds Harp 2: Community Edition — Versilian Studios; Floe team FLAC conversion and retuning. https://github.com/floe-audio/Harp ; https://versilian-studios.com/etherealwinds-harp/ ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ .",
+      "VSCO 2 CE — Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell; sample cutting Elan Hickler / Soundemote. CC0 1.0. https://github.com/sgossner/VSCO-2-CE ."
+    ]
+  },
+  {
+    "id": "D15",
+    "title": "The Broken Crown",
+    "file": "music/D15-The-Broken-Crown.ogg",
+    "seconds": 48.0,
+    "loop": true,
+    "credit": "by Yuki Vael",
+    "category": "BATTLE",
+    "label": "ボス戦",
+    "sha256": "39914e0849358a25d8a0100466668bf21ef1b9460980079457885acdf0f1f5a8",
+    "bytes": 1042584,
+    "recording_credits": [
+      "VSCO 2 CE — Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell; sample cutting Elan Hickler / Soundemote. CC0 1.0. https://github.com/sgossner/VSCO-2-CE ."
+    ]
+  },
+  {
+    "id": "D16",
+    "title": "After the Storm",
+    "file": "music/D16-After-the-Storm.ogg",
+    "seconds": 26.0,
+    "loop": false,
+    "credit": "by Yuki Vael",
+    "category": "BATTLE",
+    "label": "勝利",
+    "sha256": "38c28ab0875a3093c138060c83209be3f25d2c694bc36b9d060c4fb18cdcebbc",
+    "bytes": 548483,
+    "recording_credits": [
+      "VSCO 2 CE — Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell; sample cutting Elan Hickler / Soundemote. CC0 1.0. https://github.com/sgossner/VSCO-2-CE ."
+    ]
+  },
+  {
+    "id": "D17",
+    "title": "The Parting Path",
+    "file": "music/D17-The-Parting-Path.ogg",
+    "seconds": 67.95454166666667,
+    "loop": false,
+    "credit": "by Yuki Vael",
+    "category": "EVENT",
+    "label": "別れ",
+    "sha256": "7b4fc1208b64379f4ade1e5c12e2c15b3be8a704bdc6e18c424d51002324fcc5",
+    "bytes": 1550345,
+    "recording_credits": [
+      "VSCO 2 CE — Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell; sample cutting Elan Hickler / Soundemote. CC0 1.0. https://github.com/sgossner/VSCO-2-CE .",
+      "Etherealwinds Harp 2: Community Edition — Versilian Studios; Floe team FLAC conversion and retuning. https://github.com/floe-audio/Harp ; https://versilian-studios.com/etherealwinds-harp/ ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ."
+    ]
+  }
+]

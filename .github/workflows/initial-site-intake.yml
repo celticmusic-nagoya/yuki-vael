@@ -1,0 +1,54 @@
+name: Verify and unpack initial public site
+on:
+  push:
+    branches: [site/initial-release]
+    paths: ['.github/workflows/initial-site-intake.yml']
+permissions:
+  contents: write
+concurrency:
+  group: yuki-vael-initial-site-intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify exact approved ZIP and all payloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          source = pathlib.Path('Yuki-Vael-Official-Website-v1.zip')
+          assert source.stat().st_size == 9983419
+          assert hashlib.sha256(source.read_bytes()).hexdigest() == '763aa667e623d11a1216619c130f9037929d55b9e2b8fe42477dc07bcbf2d693'
+          with zipfile.ZipFile(source) as z:
+              assert z.testzip() is None
+              assert len(z.infolist()) == 24
+              assert sum(i.file_size for i in z.infolist()) == 10030136
+              raw = z.read('manifest.json')
+              assert hashlib.sha256(raw).hexdigest() == 'aa4725ae176caed838215360d1ac2d352150feb2964b112612c4ed0c2b72053f'
+              manifest = json.loads(raw)
+              assert len(manifest) == 23
+              assert set(z.namelist()) == set(manifest) | {'manifest.json'}
+              for name, receipt in manifest.items():
+                  p = pathlib.PurePosixPath(name)
+                  assert not p.is_absolute() and '..' not in p.parts
+                  assert name in ('.nojekyll','README.md','app.js','index.html','style.css') or p.parts[0] in ('assets','music')
+                  data = z.read(name)
+                  assert len(data) == receipt['bytes'] and hashlib.sha256(data).hexdigest() == receipt['sha256']
+              for name in z.namelist():
+                  p = pathlib.Path(name)
+                  p.parent.mkdir(parents=True, exist_ok=True)
+                  p.write_bytes(z.read(name))
+          print('Verified 23 payloads, manifest and exact archive')
+          PY
+          node --check app.js
+          git add -- .nojekyll README.md app.js index.html style.css assets music manifest.json
+          git diff --cached --stat
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Extract verified Yuki Vael public site package"
+          git push origin HEAD:refs/heads/site/initial-release
