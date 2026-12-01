@@ -19,6 +19,9 @@ for(const width of [320,390,768,1024,1440]){
  assert((await page.goto('http://127.0.0.1:8765/yuki-vael/')).ok());
  await page.evaluate(async()=>{await document.fonts.ready;for(const i of document.images){i.loading='eager';await i.decode();}});
  assert.equal(await page.locator('h1').count(),1);
+ const type=await page.locator('.hero h1').evaluate(e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect(),p=e.parentElement.getBoundingClientRect();return {font:s.fontFamily,weight:s.fontWeight,size:parseFloat(s.fontSize),fits:r.left>=p.left-1&&r.right<=p.right+1&&e.scrollWidth<=e.clientWidth+1};});
+ assert(type.font.includes('Georgia')&&type.weight==='400'&&type.size<=138&&type.fits,'hero typography '+JSON.stringify(type));
+ console.log('HERO_TYPE '+width+' '+JSON.stringify(type));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow '+width);
  const catalog=await page.locator('#catalog').evaluate(e=>JSON.parse(e.textContent));
  assert.equal(catalog.length,7);assert.equal(await page.locator('.track-button').count(),7);
