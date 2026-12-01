@@ -1,2 +1,8 @@
-# yuki-vael
-Official website of Yuki Vael — Celtic music, original soundtracks and game development.
+# Yuki Vael Official Website v1
+公開用静的サイト。追加費用不要。`index.html` を開くとプレビューできます。GitHub Pages公開時は、このZIPを展開し、ルートのファイルとフォルダを専用リポジトリ（推奨名 `yuki-vael`）へ配置してください。GitHub Settings > Pages > Deploy from a branch > main / (root)。公開URLが実際に開けることを確認してからSNSと団体サイトに追加します。
+
+- 7曲の試聴候補（Ogg）と録音素材クレジットを収録。正式採用・ゲーム統合ではありません。
+- 顔写真・個人連絡先・未確認個人SNS URL・編集原本・非圧縮マスター・公開未確認音源は含めません。
+- 音源・画像はすべて同一サイトの相対パス。外部スクリプトやアナリティクスなし。
+- 新規楽曲の追加は個別の公開適格性、音声SHA、ライセンス表示を確認してから。
+- QAは実ローカル素材のブラウザ内読込で実施。公開先でのネットワーク配信/Android実機は未確認。
